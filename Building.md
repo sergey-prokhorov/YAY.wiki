@@ -7,6 +7,8 @@
 
 the Tape and Сarbon makes the aircraft really strong!
 
+![Assembling Plan](https://github.com/sergey-prokhorov/YAY/raw/master/stuff/assembling%20plan.png)
+
 # Wing Blank
 1. download and print the [template](https://github.com/sergey-prokhorov/YAY/raw/master/drawings/main.pdf), connect printed sheets side-to-side with office tape, cut out template with scissors or cutter knife.
 2. place the template on to a foam sheet and outline it with a pencil then mirror template and repeat.
